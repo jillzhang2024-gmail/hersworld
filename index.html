@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>她世界 | 女性成长社区</title>
+
+<style>
+:root {
+  --bg: #fffaf8;
+  --card: #ffffff;
+  --text: #2d1f1b;
+  --subtext: #6d5a54;
+  --primary: #a63f3f;
+  --line: #ead8d1;
+  --shadow: 0 10px 30px rgba(120, 70, 50, 0.08);
+}
+
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  width: min(100% - 32px, 1100px);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-desc {
+  color: var(--subtext);
+  margin-bottom: 30px;
+}
+
+/* ===== founders ===== */
+
+.founders {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.founder {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+/* ⭐ 关键优化：头像不再切头 */
+.founder-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  flex-shrink: 0;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+/* 文字区域 */
+.founder-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.founder h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.founder small {
+  display: block;
+  color: var(--primary);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* ⭐ 竖排优化 */
+.founder-bio {
+  margin: 0;
+  color: var(--subtext);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 移动端 */
+@media (max-width: 768px) {
+  .founders {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="section">
+  <div class="container">
+
+    <h2 class="section-title">她们发起，她们加入，她们共创</h2>
+    <p class="section-desc">
+      她世界的发起，源于真实关系与长期同行。
+    </p>
+
+    <div class="founders">
+
+      <!-- 沈燕燕 -->
+      <div class="founder">
+        <img 
+          src="./shen.jpg"
+          class="founder-avatar"
+          alt="沈燕燕"
+        >
+        <div class="founder-content">
+          <h3>沈燕燕</h3>
+          <small>《她世界》发起人</small>
+          <p class="founder-bio">
+            暨南大学 信息工程<br>
+            昆士兰大学 市场营销硕士<br>
+            对外经贸大学 金融投资硕士<br>
+            中华文化促进会 东方美学导师<br>
+            国学文化导师<br>
+            万科地产 高级营销经理<br>
+            市场研究经理<br>
+            和昌地产 商业定位总监<br>
+            旭辉地产 投资部经理<br>
+            自主创业<br>
+            房地产全案定位、策划、城市研究<br>
+            医美 伊美水北京区域<br>
+            24年百万大咖<br>
+            连续三年区域TOP50
+          </p>
+        </div>
+      </div>
+
+      <!-- 柴京 -->
+      <div class="founder">
+        <img 
+          src="./chai.jpg"
+          class="founder-avatar"
+          alt="柴京"
+        >
+        <div class="founder-content">
+          <h3>柴京</h3>
+          <small>《她世界》发起人</small>
+          <p class="founder-bio">
+            首都师范大学 教育（中文）<br>
+            人民大学 市场营销<br>
+            中华文化促进会 国学文化导师<br>
+            北京小学 语文老师班主任<br>
+            万科地产 项目营销经理<br>
+            中建地产 营销管理部副经理<br>
+            中海地产 营销管理部副经理<br>
+            世茂地产 区域营销总监<br>
+            金融地产 板块营销总监<br>
+            未来科学城置业 营销管理部经理<br>
+            自主创业 房地产全案定位、策划、城市研究<br>
+            独立家庭房产 资产规划 咨询师
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
